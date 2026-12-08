@@ -19,7 +19,7 @@ BTC trades near $47,000 after bouncing about 18% off the $40,864 low of 2026-12-
 python3 main.py
 ```
 
-Writes the call to `/output/entry.txt` (268 characters, cap 400).
+Writes the call to `/output/entry.txt` (269 characters, cap 400).
 
 ## License
 
