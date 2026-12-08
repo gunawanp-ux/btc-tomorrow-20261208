@@ -15,10 +15,10 @@ import os
 
 ENTRY = (
     "BTC pushes toward $49,500 tomorrow as the oversold bounce off "
-    "the $40,900 low extends into the Fed decision, with dip-buyers "
-    "defending every pullback above $46,000. Invalid if BTC closes "
-    "the day below $45,800 -- then the bounce is dead and $42,000 "
-    "is back on the table."
+    "the $40,900 low extends into Wednesday's Fed decision, with "
+    "dip-buyers defending every pullback above $46,000. Invalid if "
+    "BTC closes the day below $45,800 -- then the bounce is dead and "
+    "$42,000 is back on the table."
 )
 
 MAX_CHARS = 400
